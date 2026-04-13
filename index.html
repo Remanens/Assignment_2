@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Grand Oven — Kolkata's finest artisan café, Est. 1887. Slow-fermented sourdoughs, hand-crafted pastries, and single-origin coffees on Park Street." />
+  <title>The Grand Oven — Baked with Heritage. Served with Soul.</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     HEADER
+═══════════════════════════════════════ -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="The Grand Oven — Home">
+      <span class="logo-name">The Grand Oven</span>
+      <span class="logo-est">Est. 1887 · Park Street, Kolkata</span>
+    </a>
+    <nav class="main-nav" role="navigation" aria-label="Primary navigation">
+      <a href="index.html"   class="nav-link">Home</a>
+      <a href="about.html"   class="nav-link">About</a>
+      <a href="menu.html"    class="nav-link">Menu</a>
+      <a href="order.html"   class="nav-link">Order</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="order.html" class="btn btn-primary nav-reserve" aria-label="Reserve a table">Reserve</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile nav drawer -->
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+  <ul class="mobile-nav-list" role="list">
+    <li><a href="index.html"   class="mobile-nav-link">Home</a></li>
+    <li><a href="about.html"   class="mobile-nav-link">About</a></li>
+    <li><a href="menu.html"    class="mobile-nav-link">Menu</a></li>
+    <li><a href="order.html"   class="mobile-nav-link">Order &amp; Reserve</a></li>
+    <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+<main id="main-content">
+
+<!-- ═══════════════════════════════════════
+     HERO
+═══════════════════════════════════════ -->
+<section class="hero" aria-label="Hero — The Grand Oven">
+  <div class="hero-bg" role="img" aria-label="Artisan sourdough bread, freshly baked"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-content">
+    <div class="hero-eyebrow" aria-hidden="true">
+      <span class="hero-line"></span>
+      <span class="hero-est">Est. 1887 · Park Street, Kolkata</span>
+    </div>
+
+    <h1 class="hero-title">
+      Baked with<br /><em>Heritage.</em><br />Served with Soul.
+    </h1>
+
+    <p class="hero-tagline">
+      Kolkata's oldest artisan café. Five generations. One sourdough starter — cultivated since 1965.
+    </p>
+
+    <div class="hero-ctas">
+      <a href="menu.html"  class="btn btn-primary">Explore the Menu</a>
+      <a href="order.html" class="btn btn-ghost">Reserve a Table</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span class="hero-scroll-text">Scroll</span>
+    <span class="hero-scroll-line"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     TRUST BAR
+═══════════════════════════════════════ -->
+<div class="trust-bar" aria-label="Key facts about The Grand Oven">
+  <div class="container trust-bar-inner">
+    <div class="trust-item">
+      <span class="trust-num">138</span>
+      <span class="trust-label">Years of Heritage</span>
+    </div>
+    <div class="trust-divider" aria-hidden="true"></div>
+    <div class="trust-item">
+      <span class="trust-num">5</span>
+      <span class="trust-label">Generations, One Family</span>
+    </div>
+    <div class="trust-divider" aria-hidden="true"></div>
+    <div class="trust-item">
+      <span class="trust-num">1965</span>
+      <span class="trust-label">Sourdough Starter Since</span>
+    </div>
+    <div class="trust-divider" aria-hidden="true"></div>
+    <div class="trust-item">
+      <span class="trust-num">17B</span>
+      <span class="trust-label">Park Street, Always</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     FEATURED PRODUCTS
+═══════════════════════════════════════ -->
+<section class="section featured-section" aria-labelledby="featured-heading">
+  <div class="container">
+
+    <div class="featured-header">
+      <div>
+        <span class="section-label">From Our Kitchen</span>
+        <h2 class="section-title" id="featured-heading">Crafted Daily.<br />Never Compromised.</h2>
+      </div>
+      <a href="menu.html" class="btn btn-outline" style="flex-shrink:0;">View Full Menu</a>
+    </div>
+
+    <div class="featured-grid">
+
+      <!-- 1 -->
+      <article class="product-card reveal">
+        <div class="product-card-top">
+          <h3 class="product-name">Saffron &amp; Cardamom Milk Bread</h3>
+          <span class="badge badge-gold">Signature</span>
+        </div>
+        <p class="product-desc">A Mughal-inspired enriched loaf gilded with Kashmiri kesar and Malabar cardamom. First baked by Hari Narayan in 1893 — and not once taken off the menu since.</p>
+        <div class="product-footer">
+          <span class="product-price">₹95/loaf &nbsp;·&nbsp; ₹28/slice</span>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="product-card reveal reveal-delay-1">
+        <div class="product-card-top">
+          <h3 class="product-name">Colonial White Sourdough</h3>
+          <span class="badge badge-terracotta">Bestseller</span>
+        </div>
+        <p class="product-desc">Slow-fermented over 48 hours using a wild starter cultivated from Hooghly riverbank yeasts in 1965. Refreshed without interruption every morning since. Complex, alive, irreplaceable.</p>
+        <div class="product-footer">
+          <span class="product-price">₹120/loaf &nbsp;·&nbsp; ₹35/slice</span>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="product-card reveal reveal-delay-2">
+        <div class="product-card-top">
+          <h3 class="product-name">Victoria Sponge Slice</h3>
+          <span class="badge badge-gold">Heritage Classic</span>
+        </div>
+        <p class="product-desc">From the handwritten notebook our founder carried from the Calcutta Club. Unchanged since the era of colonial ladies' tea parties. The recipe requires no improvement.</p>
+        <div class="product-footer">
+          <span class="product-price">₹80/slice &nbsp;·&nbsp; ₹340 whole</span>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="product-card reveal reveal-delay-3">
+        <div class="product-card-top">
+          <h3 class="product-name">Saffron Cardamom Latte</h3>
+          <span class="badge badge-terracotta">Must Try</span>
+        </div>
+        <p class="product-desc">Inspired by qahwa — the spiced coffee of Central Asian Sufi lodges. Single-origin Coorg espresso, house-made cardamom syrup, and a pinch of genuine Kashmiri kesar. Hari Narayan served a version of this in 1892.</p>
+        <div class="product-footer">
+          <span class="product-price">₹165</span>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="product-card reveal reveal-delay-4">
+        <div class="product-card-top">
+          <h3 class="product-name">Dark Chocolate &amp; Chai Tart</h3>
+          <span class="badge badge-sage">Chef's Special</span>
+        </div>
+        <p class="product-desc">Two colonial arrivals united at last. Our own masala chai blend folded into a single-origin Idukki dark chocolate filling. Bittersweet, aromatic, and completely unapologetic about it.</p>
+        <div class="product-footer">
+          <span class="product-price">₹135 &nbsp;·&nbsp; ₹95/slice</span>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="product-card reveal reveal-delay-5">
+        <div class="product-card-top">
+          <h3 class="product-name">Heritage High Tea Set</h3>
+          <span class="badge badge-gold">For Two</span>
+        </div>
+        <p class="product-desc">Three assorted pastries and a pot of Darjeeling or Masala Chai, served on the original Kapoor family crockery. A tribute to the colonial tea tradition. Best taken slowly, on the courtyard side.</p>
+        <div class="product-footer">
+          <span class="product-price">₹290 for two</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     STORY PREVIEW
+═══════════════════════════════════════ -->
+<section class="section story-section" aria-labelledby="story-heading">
+  <div class="container">
+    <div class="story-inner">
+
+      <div class="story-image-wrap reveal">
+        <img
+          src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=900&q=80"
+          alt="Artisan bread loaves cooling on a rack at The Grand Oven"
+          width="900"
+          height="1125"
+          loading="lazy"
+        />
+        <div class="story-badge">
+          <span class="story-badge-year">1887</span>
+          <span class="story-badge-label">Park Street, Calcutta</span>
+        </div>
+      </div>
+
+      <div class="story-text reveal reveal-delay-2">
+        <span class="section-label">Our Story</span>
+        <h2 id="story-heading" class="section-title">The Oldest Oven<br />on Park Street</h2>
+
+        <p class="story-pull">"He spent four years inside those kitchens. Then he opened his own — and called it The Grand Oven. Not for its size, which was modest, but for the scale of ambition that lived inside it."</p>
+
+        <p>In 1887, Shri Hari Narayan Kapoor arrived in Calcutta from Banaras with three things: a worn copper mixing bowl, a notebook of his mother's recipe annotations, and a letter of introduction to the head baker at the Calcutta Club.</p>
+
+        <p>He learned to laminate croissant dough in the French tradition. He also learned to refuse the British bakers' dismissal of the ingredients surrounding them — the Kashmiri saffron, the Malabar cardamom, the kewra water from the Old Market.</p>
+
+        <p>Five generations of the Kapoor family have run The Grand Oven since. The copper bowl sits in a glass case beside the entrance. The Park Street address has not changed.</p>
+
+        <a href="about.html" class="btn btn-outline" style="align-self:flex-start;margin-top:0.5rem;">Read the Full Story</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     TESTIMONIALS
+═══════════════════════════════════════ -->
+<section class="section testimonials-section" aria-labelledby="testimonials-heading">
+  <div class="container">
+
+    <div class="testimonials-header reveal">
+      <span class="section-label">What Our Guests Say</span>
+      <h2 class="section-title" id="testimonials-heading">Voices from<br />Park Street</h2>
+    </div>
+
+    <div class="testimonials-wrap" aria-live="polite">
+      <div class="testimonials-track" id="t-track" role="list">
+
+        <div class="testimonial-slide" role="listitem">
+          <div class="testimonial-card">
+            <div class="testimonial-stars" aria-label="Five stars">★★★★★</div>
+            <blockquote class="testimonial-quote">I work from The Grand Oven every Thursday without fail. The saffron latte and the light through the courtyard windows are simply impossible to give up. My most productive mornings all happen at the same table by the arched window.</blockquote>
+            <p class="testimonial-author"><strong>Ananya Bose</strong>Senior Architect, Kolkata</p>
+          </div>
+        </div>
+
+        <div class="testimonial-slide" role="listitem">
+          <div class="testimonial-card">
+            <div class="testimonial-stars" aria-label="Five stars">★★★★★</div>
+            <blockquote class="testimonial-quote">Best study spot on Park Street and I have tried every single cafe on this road. The Study Combo is genuinely the best deal in South Kolkata. And that sourdough — I have dreamt about it. Multiple times. Not embarrassed.</blockquote>
+            <p class="testimonial-author"><strong>Arjun Chatterjee</strong>Jadavpur University, Engineering Final Year</p>
+          </div>
+        </div>
+
+        <div class="testimonial-slide" role="listitem">
+          <div class="testimonial-card">
+            <div class="testimonial-stars" aria-label="Five stars">★★★★★</div>
+            <blockquote class="testimonial-quote">We have celebrated every birthday in this family at The Grand Oven for eleven years. Something about the warmth of this place does not change — only the number of candles on the cake, and the height of the grandchildren.</blockquote>
+            <p class="testimonial-author"><strong>Mrs. Meenakshi Dutta</strong>Retired Schoolteacher, Ballygunge</p>
+          </div>
+        </div>
+
+        <div class="testimonial-slide" role="listitem">
+          <div class="testimonial-card">
+            <div class="testimonial-stars" aria-label="Five stars">★★★★★</div>
+            <blockquote class="testimonial-quote">Had a critical partnership meeting here over their Heritage High Tea. We closed the deal before the second pot of Darjeeling arrived. I credit the cardamom latte entirely. Ordering it before every important meeting from now on.</blockquote>
+            <p class="testimonial-author"><strong>Rohan Singhania</strong>Co-founder, NextIn Ventures</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="testimonials-controls" aria-label="Testimonial navigation">
+      <button class="t-btn" id="t-prev" aria-label="Previous testimonial">&#8592;</button>
+      <div class="t-dots" role="tablist" aria-label="Testimonial dots">
+        <button class="t-dot active" aria-label="Testimonial 1" role="tab"></button>
+        <button class="t-dot" aria-label="Testimonial 2" role="tab"></button>
+        <button class="t-dot" aria-label="Testimonial 3" role="tab"></button>
+        <button class="t-dot" aria-label="Testimonial 4" role="tab"></button>
+      </div>
+      <button class="t-btn" id="t-next" aria-label="Next testimonial">&#8594;</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     HOURS & LOCATION
+═══════════════════════════════════════ -->
+<section class="section hours-section" aria-labelledby="hours-heading">
+  <div class="container">
+    <div class="hours-inner">
+
+      <div class="reveal">
+        <span class="section-label">Opening Hours</span>
+        <h2 class="section-title" id="hours-heading">We Are Open<br />Tuesday to Sunday</h2>
+        <p class="section-subtitle">Walk-ins are warmly welcomed. We recommend booking in advance on weekends and during Durga Puja season.</p>
+
+        <div class="hours-table" role="table" aria-label="Opening hours">
+          <div class="hours-row" role="row">
+            <span class="hours-day" role="cell">Tuesday – Sunday</span>
+            <span class="hours-time" role="cell">7:30 AM – 9:00 PM</span>
+          </div>
+          <div class="hours-row" role="row">
+            <span class="hours-day" role="cell">Monday</span>
+            <span class="hours-closed" role="cell">Closed</span>
+          </div>
+          <div class="hours-row" role="row">
+            <span class="hours-day" role="cell">Breakfast Service</span>
+            <span class="hours-time" role="cell">7:30 – 11:00 AM</span>
+          </div>
+          <div class="hours-row" role="row">
+            <span class="hours-day" role="cell">Durga Puja</span>
+            <span class="hours-time" role="cell">Extended — see socials</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="location-card reveal reveal-delay-2">
+        <span class="section-label">Find Us</span>
+        <h3 style="font-family:var(--font-display);font-size:1.75rem;font-weight:400;color:var(--ivory);margin-bottom:0.25rem;">17B, Park Street</h3>
+        <p style="font-size:0.875rem;color:rgba(253,250,243,0.5);margin-bottom:1.25rem;">Kolkata – 700 016, West Bengal</p>
+
+        <div class="location-detail">
+          <span class="location-icon" aria-hidden="true">&#9742;</span>
+          <span><a href="tel:+919876543210">+91-98765-43210</a></span>
+        </div>
+        <div class="location-detail">
+          <span class="location-icon" aria-hidden="true">&#9993;</span>
+          <span><a href="mailto:hello@thegrandoven.in">hello@thegrandoven.in</a></span>
+        </div>
+        <div class="location-detail">
+          <span class="location-icon" aria-hidden="true">&#128205;</span>
+          <span>Park Street / Mullick Bazar area — 3 min walk from Park Street Metro Station.</span>
+        </div>
+
+        <div style="margin-top:1.75rem;">
+          <a href="order.html" class="btn btn-terracotta btn-full">Reserve a Table</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FAQ
+═══════════════════════════════════════ -->
+<section class="section faq-section" aria-labelledby="faq-heading">
+  <div class="container text-center">
+    <span class="section-label">Frequently Asked</span>
+    <h2 class="section-title" id="faq-heading">Before You Visit</h2>
+    <p class="section-subtitle">Everything you need to know before your first — or fiftieth — visit to Park Street.</p>
+  </div>
+
+  <div class="container">
+    <div class="accordion" role="list">
+
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-trigger" aria-expanded="false">
+          Can I walk in without a reservation?
+          <span class="accordion-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion-body">
+          <p class="accordion-content">Yes, walk-ins are warmly welcomed subject to availability. We recommend booking in advance on weekends, public holidays, and during Durga Puja season.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-trigger" aria-expanded="false">
+          How far in advance can I book?
+          <span class="accordion-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion-body">
+          <p class="accordion-content">Up to 14 days in advance through our online booking system. For groups of 7 or more, please contact us directly via WhatsApp for special arrangements.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-trigger" aria-expanded="false">
+          Do you accommodate dietary requirements?
+          <span class="accordion-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion-body">
+          <p class="accordion-content">Yes — we offer vegan, vegetarian, Jain, and gluten-aware options across our menu. Please indicate your requirements at the time of booking and we will ensure your table is briefed accordingly.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-trigger" aria-expanded="false">
+          Is there WiFi? Is it suitable for working?
+          <span class="accordion-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion-body">
+          <p class="accordion-content">Yes, complimentary high-speed WiFi across all sections. Power points are available at Heritage Section tables. We welcome remote workers and students — the Study Combo was created specifically with you in mind.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-trigger" aria-expanded="false">
+          How do I order a custom celebration cake?
+          <span class="accordion-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion-body">
+          <p class="accordion-content">Use our Custom Order form with a minimum 72-hour lead time. A member of our team will contact you within 4 working hours to confirm your order and discuss details.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" role="listitem">
+        <button class="accordion-trigger" aria-expanded="false">
+          What payment methods do you accept?
+          <span class="accordion-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="accordion-body">
+          <p class="accordion-content">In-café: UPI (Google Pay, PhonePe, Paytm), debit and credit cards, and cash. For custom orders: 50% advance via UPI or bank transfer. We do not accept cheques.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div>
+        <p class="footer-logo-name">The Grand Oven</p>
+        <p class="footer-logo-sub">Est. 1887 · Kolkata</p>
+        <p class="footer-bio">An artisan café rooted in 138 years of Kolkata's culinary heritage. Five generations of the Kapoor family. One Park Street address. One sourdough starter, refreshed every morning since 1965.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/thegrandoven" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+          <a href="https://facebook.com/thegrandoven" class="footer-social-link" aria-label="Facebook" target="_blank" rel="noopener">FB</a>
+          <a href="https://wa.me/9876543210" class="footer-social-link" aria-label="WhatsApp" target="_blank" rel="noopener">WA</a>
+        </div>
+      </div>
+
+      <!-- Explore -->
+      <div>
+        <p class="footer-col-title">Explore</p>
+        <ul class="footer-col-links">
+          <li><a href="index.html"   class="footer-col-link">Home</a></li>
+          <li><a href="about.html"   class="footer-col-link">Our Story</a></li>
+          <li><a href="menu.html"    class="footer-col-link">Menu</a></li>
+          <li><a href="order.html"   class="footer-col-link">Reserve a Table</a></li>
+          <li><a href="order.html"   class="footer-col-link">Custom Orders</a></li>
+          <li><a href="contact.html" class="footer-col-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Specialities -->
+      <div>
+        <p class="footer-col-title">Specialities</p>
+        <ul class="footer-col-links">
+          <li><a href="menu.html" class="footer-col-link">Colonial White Sourdough</a></li>
+          <li><a href="menu.html" class="footer-col-link">Saffron Milk Bread</a></li>
+          <li><a href="menu.html" class="footer-col-link">Heritage High Tea</a></li>
+          <li><a href="menu.html" class="footer-col-link">Saffron Cardamom Latte</a></li>
+          <li><a href="menu.html" class="footer-col-link">Study Combo</a></li>
+          <li><a href="menu.html" class="footer-col-link">Custom Celebration Cakes</a></li>
+        </ul>
+      </div>
+
+      <!-- Visit -->
+      <div>
+        <p class="footer-col-title">Visit Us</p>
+        <address class="footer-address">
+          <strong>17B, Park Street</strong>
+          Kolkata – 700 016<br />
+          West Bengal, India<br /><br />
+          <strong>Tue – Sun</strong>
+          7:30 AM – 9:00 PM<br />
+          Closed Mondays<br /><br />
+          <a href="tel:+919876543210" style="color:rgba(253,250,243,0.6);">+91-98765-43210</a><br />
+          <a href="mailto:hello@thegrandoven.in" style="color:rgba(253,250,243,0.6);">hello@thegrandoven.in</a>
+        </address>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2025 The Grand Oven. All rights reserved. Est. 1887, Park Street, Kolkata.</p>
+      <div class="footer-legal-links">
+        <a href="privacy.html" class="footer-legal-link">Privacy Policy</a>
+        <a href="terms.html"   class="footer-legal-link">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

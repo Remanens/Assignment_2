@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Grand Oven menu — Artisan breads, cakes, pastries, coffees, teas, seasonal specials and combos. Est. 1887, Park Street, Kolkata." />
+  <title>Menu — The Grand Oven, Est. 1887</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     HEADER
+═══════════════════════════════════════ -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="The Grand Oven — Home">
+      <span class="logo-name">The Grand Oven</span>
+      <span class="logo-est">Est. 1887 · Park Street, Kolkata</span>
+    </a>
+    <nav class="main-nav" role="navigation" aria-label="Primary navigation">
+      <a href="index.html"   class="nav-link">Home</a>
+      <a href="about.html"   class="nav-link">About</a>
+      <a href="menu.html"    class="nav-link active">Menu</a>
+      <a href="order.html"   class="nav-link">Order</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="order.html" class="btn btn-primary nav-reserve">Reserve</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+  <ul class="mobile-nav-list" role="list">
+    <li><a href="index.html"   class="mobile-nav-link">Home</a></li>
+    <li><a href="about.html"   class="mobile-nav-link">About</a></li>
+    <li><a href="menu.html"    class="mobile-nav-link">Menu</a></li>
+    <li><a href="order.html"   class="mobile-nav-link">Order &amp; Reserve</a></li>
+    <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+<main id="main-content">
+
+<!-- ═══════════════════════════════════════
+     PAGE HERO
+═══════════════════════════════════════ -->
+<section class="page-hero" aria-label="Menu introduction">
+  <div class="container">
+    <span class="page-hero-label">The Menu</span>
+    <h1 class="page-hero-title">Curated Daily.<br /><em style="font-style:italic;">Never Rushed.</em></h1>
+    <p class="page-hero-subtitle">Every item carries a provenance, a preparation, and a reason. We bake what we believe in — and we have believed in the same things since 1887.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FILTER TABS
+═══════════════════════════════════════ -->
+<div class="menu-filters" role="navigation" aria-label="Menu categories">
+  <div class="container">
+    <div class="filter-tabs" role="tablist">
+      <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="filter-tab" data-filter="breads" role="tab" aria-selected="false">Artisan Breads</button>
+      <button class="filter-tab" data-filter="cakes" role="tab" aria-selected="false">Cakes &amp; Pastries</button>
+      <button class="filter-tab" data-filter="coffee" role="tab" aria-selected="false">Coffee</button>
+      <button class="filter-tab" data-filter="tea" role="tab" aria-selected="false">Tea</button>
+      <button class="filter-tab" data-filter="seasonal" role="tab" aria-selected="false">Seasonal</button>
+      <button class="filter-tab" data-filter="combos" role="tab" aria-selected="false">Combos</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     ARTISAN BREADS
+═══════════════════════════════════════ -->
+<section class="menu-section container" data-cat="breads" aria-labelledby="breads-heading">
+  <div class="menu-section-head reveal">
+    <span class="section-label">From the Oven</span>
+    <h2 id="breads-heading" class="menu-section-title">Artisan Breads</h2>
+    <p class="menu-section-desc">Each loaf is shaped by hand and baked to order. Whole or by the slice — every cut reveals the same care that went into every hour of fermentation.</p>
+  </div>
+
+  <div class="menu-grid">
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Colonial White Sourdough</h3>
+        <span class="menu-item-price">₹120 / ₹35</span>
+      </div>
+      <span class="badge badge-terracotta" style="align-self:flex-start;">Bestseller</span>
+      <p class="menu-item-desc">Slow-fermented for 48 hours. Open crumb. Burnished, crackled crust. Pairs with cultured butter or the house preserves of your choice.</p>
+      <p class="menu-item-heritage">First brought to Calcutta by British colonists in the 1880s, sourdough was transformed in Indian hands when bakers discovered that the wild yeasts of the Hooghly riverbank — particular to this city, this air, this water — produced a crumb more complex and more alive than any English loaf. Our starter was cultivated here in 1965 and has been refreshed without interruption every morning since.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Saffron &amp; Cardamom Milk Bread</h3>
+        <span class="menu-item-price">₹95 / ₹28</span>
+      </div>
+      <span class="badge badge-gold" style="align-self:flex-start;">Signature</span>
+      <p class="menu-item-desc">An enriched, pillowy loaf gilded with Kashmiri kesar and perfumed with Malabar cardamom. Golden-hued, gently sweet, extraordinary with a cup of Darjeeling.</p>
+      <p class="menu-item-heritage">Inspired by the enriched doughs of Mughal royal kitchens — where saffron, traded westward along the Silk Road, gilded both rice and bread — this loaf carries the golden hue of Kashmiri kesar. Hari Narayan first baked it in 1893. It has not left the menu since.</p>
+    </article>
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Masala Focaccia</h3>
+        <span class="menu-item-price">₹140</span>
+      </div>
+      <p class="menu-item-desc">Dimpled and olive-oiled in the Italian tradition, then finished with mustard seed, kalonji, ajwain, and fresh curry leaves. Warm, aromatic, deeply savoury.</p>
+      <p class="menu-item-heritage">The Italian focaccia arrived in Goa through Portuguese trade routes in the 16th century. When Goan bakers began adding ajwain and green chilli to their flatbreads in the 1920s, a coastal fusion was born. Our Kolkata interpretation adds mustard seed and kalonji — the black seeds Bengali grandmothers put in everything, for good reason.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Whole Wheat Heritage Loaf</h3>
+        <span class="menu-item-price">₹85 / ₹24</span>
+      </div>
+      <span class="badge badge-sage" style="align-self:flex-start;">Vegan</span>
+      <p class="menu-item-desc">Stone-ground Rajasthani atta, slow-risen, with a dense, nourishing crumb and a crust that rewards patience. The simplest thing we bake. The one our founder loved most.</p>
+      <p class="menu-item-heritage">Atta bread has sustained Indian civilisation for over four millennia. Our version uses stone-ground whole wheat from a heritage Rajasthani chakki — the same grain-milling method described by Chanakya in the Arthashastra in 300 BCE.</p>
+    </article>
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Garlic &amp; Herb Ciabatta</h3>
+        <span class="menu-item-price">₹110</span>
+      </div>
+      <p class="menu-item-desc">Open-structured Italian ciabatta with roasted Bengali garlic and a generous hand of fresh coriander. Pale gold beneath, chewy and aromatic throughout.</p>
+      <p class="menu-item-heritage">Ciabatta arrived in Bombay through Italian merchant ships in the early 1900s and found a permanent home in India's beloved Irani cafes — those Zoroastrian-run establishments that first taught India's cities how to linger over coffee. We brought it to Calcutta and made it ours.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Rye &amp; Jaggery Dark Bread</h3>
+        <span class="menu-item-price">₹130 / ₹38</span>
+      </div>
+      <span class="badge badge-terracotta" style="align-self:flex-start;">New</span>
+      <p class="menu-item-desc">Dense, dark, and bittersweet — rye flour slow-fermented with a jaggery-boosted starter. Unusual. Remarkable. Best with aged cheese or cultured butter.</p>
+      <p class="menu-item-heritage">Rye bread was the daily staple of British army mess halls in colonial India. Our version adds Indian jaggery — the dark, mineral-rich unrefined cane sugar pressed in Bengal since the Vedic period — which gives this loaf its bittersweet depth and the character that separates it from any European rye you have encountered.</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CAKES & PASTRIES
+═══════════════════════════════════════ -->
+<section class="menu-section container" data-cat="cakes" aria-labelledby="cakes-heading">
+  <div class="menu-section-head reveal">
+    <span class="section-label">The Patisserie</span>
+    <h2 id="cakes-heading" class="menu-section-title">Cakes &amp; Pastries</h2>
+    <p class="menu-section-desc">Assembled by hand, rested overnight, and finished with a precision that has been refined across five generations. Not hurried. Never. </p>
+  </div>
+
+  <div class="menu-grid">
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Classic Victoria Sponge</h3>
+        <span class="menu-item-price">₹340 / ₹80</span>
+      </div>
+      <span class="badge badge-gold" style="align-self:flex-start;">Heritage Classic</span>
+      <p class="menu-item-desc">Two layers of featherweight sponge, filled with house-set jam and hand-whipped cream. The recipe is unchanged from the handwritten notebook our founder brought from the Calcutta Club.</p>
+      <p class="menu-item-heritage">Named after Queen Victoria, who was said to require a slice with her afternoon tea each day at Balmoral. The sponge became the aspirational centrepiece of Calcutta's colonial ladies' tea parties from the 1870s. Our recipe comes directly from the Calcutta Club — unchanged, unimproved, because it requires neither.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Rose &amp; Pistachio Choux</h3>
+        <span class="menu-item-price">₹70/piece (min. 2)</span>
+      </div>
+      <p class="menu-item-desc">Airy choux shells filled with gulkand cream — rose petal preserve folded into a light vanilla custard — and finished with crushed Afghani pistachios. Fragrant. Delicate. Precise.</p>
+      <p class="menu-item-heritage">The French choux pastry technique reached India through Parsi bakers in 1930s Bombay, who filled the shells with gulkand — a rose petal preserve from Persian Ayurvedic tradition — and crushed Afghani pistachios traded through the Khyber Pass. A colonial pastry assembled from three continents, perfected on Park Street.</p>
+    </article>
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Kulfi Crème Brûlée</h3>
+        <span class="menu-item-price">₹125/cup</span>
+      </div>
+      <span class="badge badge-sage" style="align-self:flex-start;">Chef's Special</span>
+      <p class="menu-item-desc">A set kulfi custard — cardamom, pistachio, rose water — beneath a precisely caramelised sugar crust. Tap it. Let it shatter. Then taste what two centuries of dessert history taste like together.</p>
+      <p class="menu-item-heritage">Two centuries, two continents. The French technique of caramelising sugar atop a custard, fused with India's kulfi — a frozen dairy confection served in Mughal courts since Emperor Humayun's reign in the 16th century. Chef Priya brought this recipe back from Paris in 2014. Kolkata received it as if it had always existed.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Mysore Pak Petit Four</h3>
+        <span class="menu-item-price">₹60/piece (min. 3)</span>
+      </div>
+      <p class="menu-item-desc">A silken ghee-and-chickpea-flour fudge — India's most beloved confection — nestled inside a crisp French petit four shell. Serves beautifully with a small espresso or a glass of cold milk.</p>
+      <p class="menu-item-heritage">Mysore Pak was created in 1935 in the royal kitchen of Krishnaraja Wadiyar IV — a happy accident of excess ghee and chickpea flour. We have placed it inside a French petit four shell: a meeting of two royal kitchens, separated by two thousand miles and one very good idea.</p>
+    </article>
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Dark Chocolate &amp; Chai Tart</h3>
+        <span class="menu-item-price">₹135 / ₹95</span>
+      </div>
+      <span class="badge badge-terracotta" style="align-self:flex-start;">Bestseller</span>
+      <p class="menu-item-desc">A short-crust shell filled with a ganache of single-origin Idukki dark chocolate and our own masala chai blend. Bittersweet, aromatic, deeply satisfying. Best taken with the Darjeeling first flush.</p>
+      <p class="menu-item-heritage">Both chocolate and tea arrived in India through colonial trade routes. Our tart fuses them — as they perhaps always deserved to be fused. The chai is our own masala blend. The chocolate is single-origin Idukki.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Seasonal Bengali Mishti Platter</h3>
+        <span class="menu-item-price">₹180 (serves 2)</span>
+      </div>
+      <span class="badge badge-gold" style="align-self:flex-start;">Kolkata Special</span>
+      <p class="menu-item-desc">A rotating platter of traditional Bengali sweets made in our kitchen — sandesh, lyangcha, or pantua in winter; mango sandesh and mishti doi in summer. Served with Darjeeling or Kashmiri Noon Chai.</p>
+      <p class="menu-item-heritage">Bengal's mishti tradition is among the oldest and most sophisticated in the world. Our platter rotates with the season and the occasion, made to traditional recipes we have inherited and refined over generations.</p>
+    </article>
+
+    <article class="menu-item reveal" style="grid-column:1/-1;max-width:600px;">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Custom Celebration Cake</h3>
+        <span class="menu-item-price">From ₹900</span>
+      </div>
+      <span class="badge badge-gold" style="align-self:flex-start;">Made to Order</span>
+      <p class="menu-item-desc">Crafted entirely by hand, to a brief that does not exist anywhere else. We bake to your specification — flavour, tier count, dietary requirements, and decoration. 72-hour advance order required.</p>
+      <p class="menu-item-heritage">A tradition of bespoke celebratory baking that began with our founder's first wedding commission in 1891. Every milestone deserves a cake built for it specifically. <a href="order.html" style="color:var(--terracotta);font-weight:400;">Place a custom order →</a></p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     COFFEE
+═══════════════════════════════════════ -->
+<section class="menu-section container" data-cat="coffee" aria-labelledby="coffee-heading">
+  <div class="menu-section-head reveal">
+    <span class="section-label">The Bar</span>
+    <h2 id="coffee-heading" class="menu-section-title">Coffee</h2>
+    <p class="menu-section-desc">Single-origin. Ground fresh. Never compromised. We source from estates we know, and prepare each cup as if it were the first one of the morning.</p>
+  </div>
+
+  <div class="menu-grid">
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">South Indian Filter Kaapi</h3>
+        <span class="menu-item-price">₹50 / ₹80</span>
+      </div>
+      <span class="badge badge-gold" style="align-self:flex-start;">Heritage</span>
+      <p class="menu-item-desc">Single-estate Chikmagalur beans, cold-drip steeped for twelve hours. Served the traditional way: foamed between two brass tumblers. Rich, smooth, and irreplaceable before 10 AM.</p>
+      <p class="menu-item-heritage">Filter coffee was introduced to South India when Baba Budan — a Sufi saint returning from a Hajj pilgrimage — smuggled seven coffee seeds through Mocha port in 1600 CE. Today it is India's most beloved morning ritual.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Espresso</h3>
+        <span class="menu-item-price">₹85 / ₹115</span>
+      </div>
+      <p class="menu-item-desc">Single or double. Single-origin Coorg Arabica, ground fresh per shot, 22-second extraction. Served black in a pre-warmed cup. Clean, bright, and honest.</p>
+    </article>
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Flat White</h3>
+        <span class="menu-item-price">₹125</span>
+      </div>
+      <p class="menu-item-desc">Full-fat Amul Gold milk, microfoamed to exactly 62°C. A latte for people who find lattes too milky. Two ristretto shots. Particularly popular with the Salt Lake tech crowd on WFH mornings.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Desi Latte — Jaggery Sweetened</h3>
+        <span class="menu-item-price">₹140</span>
+      </div>
+      <span class="badge badge-gold" style="align-self:flex-start;">Signature</span>
+      <p class="menu-item-desc">Espresso and steamed milk, sweetened with house-prepared Bengal jaggery syrup instead of refined sugar. Deeper, more mineral, more interesting. We refuse to use anything else.</p>
+      <p class="menu-item-heritage">Jaggery — India's unrefined cane sugar, consumed since 4000 BCE — carries a complex mineral sweetness that plain white sugar simply cannot replicate. The glycemic impact is lower. The taste, richer. The history, immeasurably longer.</p>
+    </article>
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Cold Brew — 12-Hour Steep</h3>
+        <span class="menu-item-price">₹155</span>
+      </div>
+      <p class="menu-item-desc">Coorg Arabica, coarse-ground and cold-steeped for twelve hours. Served over hand-chipped ice, unsweetened. Smooth, low-acid, and quietly complex. The drink that Park Street's working professionals reach for in April.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Saffron Cardamom Latte</h3>
+        <span class="menu-item-price">₹165</span>
+      </div>
+      <span class="badge badge-terracotta" style="align-self:flex-start;">Must Try</span>
+      <p class="menu-item-desc">Our most requested drink. Single-origin Coorg espresso, house-made cardamom syrup, steamed Amul milk, and a pinch of genuine Kashmiri kesar. Warming, fragrant, and entirely unlike anything you will find elsewhere on Park Street.</p>
+      <p class="menu-item-heritage">Inspired by qahwa — the spiced coffee of Central Asian Sufi lodges, introduced to India through the Mughal courts. Hari Narayan Kapoor served a version of this in 1892. We have not improved upon it.</p>
+    </article>
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Iced Filter Kaapi</h3>
+        <span class="menu-item-price">₹110</span>
+      </div>
+      <p class="menu-item-desc">The traditional filter decoction, served over ice — unsweetened, or with a pour of our house jaggery syrup. A summer staple. Unapologetically South Indian. Deeply, pleasurably cold.</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     TEA
+═══════════════════════════════════════ -->
+<section class="menu-section container" data-cat="tea" aria-labelledby="tea-heading">
+  <div class="menu-section-head reveal">
+    <span class="section-label">The Kettle</span>
+    <h2 id="tea-heading" class="menu-section-title">Tea</h2>
+    <p class="menu-section-desc">India gave the world its most beloved beverage. We serve it with the respect that history demands — and with the particularity that 138 years of sourcing knowledge affords.</p>
+  </div>
+
+  <div class="menu-grid">
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Darjeeling First Flush</h3>
+        <span class="menu-item-price">₹100/pot (serves 2)</span>
+      </div>
+      <span class="badge badge-gold" style="align-self:flex-start;">Heritage</span>
+      <p class="menu-item-desc">The earliest spring harvest from a single Darjeeling estate that has supplied the Kapoor family since 1952. Pale golden liquor, muscatel character, and an aroma that makes the room pause. We receive 4kg per harvest. When it is finished, it is finished until the following April.</p>
+      <p class="menu-item-heritage">Called 'The Champagne of Teas' for its delicate muscatel character. First cultivated in Darjeeling by Arthur Campbell in 1841 during the British Raj.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Masala Chai — The Original</h3>
+        <span class="menu-item-price">₹60 / ₹80</span>
+      </div>
+      <p class="menu-item-desc">Seven whole spices, ground fresh each morning. Strong, spiced, milk-forward. The chai that the British institutionalised and Indian chai wallahs made immortal. Ours leans toward ginger and cardamom, with a long cinnamon finish.</p>
+      <p class="menu-item-heritage">The British popularised the tea habit in India to consume their plantation surplus — but it was Indian chai wallahs who transformed it into a cultural institution by adding ginger, cardamom, cinnamon, and milk. They invented a better product and kept the credit.</p>
+    </article>
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Kashmiri Noon Chai</h3>
+        <span class="menu-item-price">₹125</span>
+      </div>
+      <span class="badge badge-sage" style="align-self:flex-start;">Rare</span>
+      <p class="menu-item-desc">A distinctive dusty-rose preparation — baking soda turns the liquor its characteristic colour — finished with full-cream milk and a pinch of pink rock salt. Polarising. Unforgettable. Worth ordering even — especially — if you are sceptical.</p>
+      <p class="menu-item-heritage">Noon chai has been the morning companion of Kashmiris for centuries. Introduced to the valley by traders crossing the ancient Central Asian mountain routes. The preparation is unlike any other tea in India.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Mint Green Tea</h3>
+        <span class="menu-item-price">₹80</span>
+      </div>
+      <p class="menu-item-desc">Nilgiri green tea — clean, grassy, and low-tannic — served with fresh mint from our courtyard pot. No sugar. No additions. The quietest thing we serve, and often the most requested after a heavy meal.</p>
+    </article>
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Chamomile &amp; Local Honey Infusion</h3>
+        <span class="menu-item-price">₹90</span>
+      </div>
+      <p class="menu-item-desc">Dried chamomile blossoms grown above Darjeeling, steeped and served with a small jar of Sundarbans forest honey on the side. The most restful cup on the menu. Ordered most frequently at 4 PM.</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SEASONAL SPECIALS
+═══════════════════════════════════════ -->
+<section class="menu-section container" data-cat="seasonal" aria-labelledby="seasonal-heading">
+  <div class="menu-section-head reveal">
+    <span class="section-label">With the Calendar</span>
+    <h2 id="seasonal-heading" class="menu-section-title">Seasonal Specials</h2>
+    <p class="menu-section-desc">Kolkata's seasons are distinct, opinionated, and generous. We cook accordingly — never forcing an ingredient past its moment, always celebrating its brief return.</p>
+  </div>
+
+  <div class="menu-grid">
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Aamras Danish</h3>
+        <span class="menu-item-price">₹90</span>
+      </div>
+      <span class="badge badge-terracotta" style="align-self:flex-start;">Seasonal · May–July</span>
+      <p class="menu-item-desc">Langra mango aamras — thick, golden, and fragrant — folded into laminated Danish pastry. Kolkata summer distilled into a single bite. Available strictly while the mangoes last. They never last long enough.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Nolen Gur Croissant</h3>
+        <span class="menu-item-price">₹95</span>
+      </div>
+      <span class="badge badge-terracotta" style="align-self:flex-start;">Seasonal · Nov–Feb</span>
+      <p class="menu-item-desc">Parisian-style croissant laminated with hand-harvested nolen gur — the date palm jaggery of Bengal that arrives only in winter. Caramel, smoke, and a sweetness that is entirely unlike anything Europe has produced.</p>
+      <p class="menu-item-heritage">Nolen gur — the date palm jaggery of Bengal, harvested only in winter — is one of Bengal's most treasured seasonal ingredients. The result is neither French nor Bengali. It is entirely Park Street.</p>
+    </article>
+
+    <article class="menu-item reveal">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Rose Sharbat Lemonade</h3>
+        <span class="menu-item-price">₹100</span>
+      </div>
+      <span class="badge badge-terracotta" style="align-self:flex-start;">Seasonal · Mar–Jun</span>
+      <p class="menu-item-desc">House-pressed lemon juice, rose sharbat from Rajasthan, and chilled water. Served tall over ice with a dried rose petal. The drink that greets summer before summer is ready to be welcomed.</p>
+    </article>
+
+    <article class="menu-item reveal reveal-delay-1">
+      <div class="menu-item-top">
+        <h3 class="menu-item-name">Kahwa Spice Latte</h3>
+        <span class="menu-item-price">₹145</span>
+      </div>
+      <span class="badge badge-terracotta" style="align-self:flex-start;">Seasonal · Nov–Feb</span>
+      <p class="menu-item-desc">Kashmiri kahwa — saffron, green cardamom, cinnamon, and rose petals — infused into steamed milk and poured over a single espresso shot. A winter drink that has crossed three mountain ranges to reach your table on Park Street.</p>
+      <p class="menu-item-heritage">Kahwa is the saffron-and-spice green tea of Kashmir's Sufi heritage, traditionally served at dawn in copper samovars. Ours arrives as a latte — warming in a different register, but no less sincere.</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     COMBOS
+═══════════════════════════════════════ -->
+<section class="menu-section container" data-cat="combos" aria-labelledby="combos-heading">
+  <div class="menu-section-head reveal">
+    <span class="section-label">Designed for Occasions</span>
+    <h2 id="combos-heading" class="menu-section-title">Combos</h2>
+    <p class="menu-section-desc">Some visits deserve a framework. We have assembled these combinations for the people who come to work, to celebrate, to linger, and to talk — in the great Kolkata tradition of adda.</p>
+  </div>
+
+  <div class="combo-grid">
+
+    <article class="combo-card reveal">
+      <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:0.75rem;margin-bottom:0.75rem;">
+        <h3 class="combo-name">The Study Combo</h3>
+        <span class="badge badge-sage">Student Favourite</span>
+      </div>
+      <p class="combo-desc">Any bread slice of your choice + Filter Kaapi or Masala Chai. Designed for three-hour sessions. Ask for a seat near the power points. We will not rush you.</p>
+      <p style="font-size:0.8rem;color:var(--warm-grey);font-weight:300;line-height:1.65;margin-bottom:1.25rem;font-style:italic;">Includes: 1 bread slice · 1 Filter Kaapi or Masala Chai</p>
+      <div class="combo-footer">
+        <div>
+          <span class="combo-price">₹115</span>
+          <p class="combo-savings">Save ₹35 on individual pricing</p>
+        </div>
+        <a href="order.html" class="btn btn-outline" style="font-size:0.68rem;padding:0.6rem 1.1rem;">Reserve</a>
+      </div>
+    </article>
+
+    <article class="combo-card reveal reveal-delay-1">
+      <div style="margin-bottom:0.75rem;">
+        <h3 class="combo-name">The Sunrise Breakfast Box</h3>
+      </div>
+      <p class="combo-desc">2 bread slices (your choice) + seasonal preserve + one egg preparation of your choice + espresso. Our most-ordered weekday morning combination.</p>
+      <p style="font-size:0.8rem;color:var(--warm-grey);font-weight:300;line-height:1.65;margin-bottom:1.25rem;font-style:italic;">Available 7:30 – 11:00 AM only, Tuesday to Sunday</p>
+      <div class="combo-footer">
+        <div>
+          <span class="combo-price">₹160</span>
+        </div>
+        <a href="order.html" class="btn btn-outline" style="font-size:0.68rem;padding:0.6rem 1.1rem;">Reserve</a>
+      </div>
+    </article>
+
+    <article class="combo-card reveal">
+      <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:0.75rem;margin-bottom:0.75rem;">
+        <h3 class="combo-name">The Heritage High Tea Set</h3>
+        <span class="badge badge-gold">For Two</span>
+      </div>
+      <p class="combo-desc">3 assorted pastries (chef's selection or your choice) + one pot of Darjeeling First Flush or Masala Chai, served on the original Kapoor family crockery. Best taken slowly, on the courtyard side.</p>
+      <p style="font-size:0.8rem;color:var(--warm-grey);font-weight:300;line-height:1.65;margin-bottom:1.25rem;font-style:italic;">Serves 2 — a tribute to the colonial afternoon tea tradition</p>
+      <div class="combo-footer">
+        <div>
+          <span class="combo-price">₹290</span>
+        </div>
+        <a href="order.html" class="btn btn-outline" style="font-size:0.68rem;padding:0.6rem 1.1rem;">Reserve</a>
+      </div>
+    </article>
+
+    <article class="combo-card reveal reveal-delay-1">
+      <div style="margin-bottom:0.75rem;">
+        <h3 class="combo-name">The Adda Table</h3>
+      </div>
+      <p class="combo-desc">6 bread slices (mixed selection) + 4 pastries + 4 drinks of your choice. Named for the Bengali tradition of long, purposeless, perfect conversation.</p>
+      <p style="font-size:0.8rem;color:var(--warm-grey);font-weight:300;line-height:1.65;margin-bottom:1.25rem;font-style:italic;">For 4 guests — No reservation required. No time limit implied.</p>
+      <div class="combo-footer">
+        <div>
+          <span class="combo-price">₹760</span>
+        </div>
+        <a href="order.html" class="btn btn-outline" style="font-size:0.68rem;padding:0.6rem 1.1rem;">Reserve</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     ALLERGEN NOTE
+═══════════════════════════════════════ -->
+<section style="background:var(--cream);padding-block:3rem;border-top:1px solid var(--border);" aria-label="Allergen information">
+  <div class="container">
+    <div style="max-width:680px;margin-inline:auto;text-align:center;">
+      <span class="section-label" style="justify-content:center;">Important Note</span>
+      <p style="font-size:0.9rem;color:var(--warm-grey);font-weight:300;line-height:1.85;max-width:none;">Our kitchen handles nuts, gluten, dairy, eggs, and sesame. While we take all reasonable precautions, cross-contamination cannot be fully excluded. If you have a severe allergy, please inform your server and we will advise accordingly. Vegan and Jain options are available — please ask your server for the current list. Menu prices and seasonal items are subject to change without notice.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-logo-name">The Grand Oven</p>
+        <p class="footer-logo-sub">Est. 1887 · Kolkata</p>
+        <p class="footer-bio">An artisan café rooted in 138 years of Kolkata's culinary heritage. Five generations of the Kapoor family. One Park Street address. One sourdough starter, refreshed every morning since 1965.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/thegrandoven" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+          <a href="https://facebook.com/thegrandoven" class="footer-social-link" aria-label="Facebook" target="_blank" rel="noopener">FB</a>
+          <a href="https://wa.me/9876543210" class="footer-social-link" aria-label="WhatsApp" target="_blank" rel="noopener">WA</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Explore</p>
+        <ul class="footer-col-links">
+          <li><a href="index.html"   class="footer-col-link">Home</a></li>
+          <li><a href="about.html"   class="footer-col-link">Our Story</a></li>
+          <li><a href="menu.html"    class="footer-col-link">Menu</a></li>
+          <li><a href="order.html"   class="footer-col-link">Reserve a Table</a></li>
+          <li><a href="contact.html" class="footer-col-link">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-col-title">On the Menu</p>
+        <ul class="footer-col-links">
+          <li><a href="#breads"   class="footer-col-link">Artisan Breads</a></li>
+          <li><a href="#cakes"    class="footer-col-link">Cakes &amp; Pastries</a></li>
+          <li><a href="#coffee"   class="footer-col-link">Coffee</a></li>
+          <li><a href="#tea"      class="footer-col-link">Tea</a></li>
+          <li><a href="#seasonal" class="footer-col-link">Seasonal Specials</a></li>
+          <li><a href="#combos"   class="footer-col-link">Combos</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-col-title">Visit Us</p>
+        <address class="footer-address">
+          <strong>17B, Park Street</strong>
+          Kolkata – 700 016<br />West Bengal, India<br /><br />
+          <strong>Tue – Sun</strong>7:30 AM – 9:00 PM<br />Closed Mondays<br /><br />
+          <a href="tel:+919876543210" style="color:rgba(253,250,243,0.6);">+91-98765-43210</a><br />
+          <a href="mailto:hello@thegrandoven.in" style="color:rgba(253,250,243,0.6);">hello@thegrandoven.in</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2025 The Grand Oven. All rights reserved. Est. 1887, Park Street, Kolkata.</p>
+      <div class="footer-legal-links">
+        <a href="privacy.html" class="footer-legal-link">Privacy Policy</a>
+        <a href="terms.html"   class="footer-legal-link">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

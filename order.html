@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Reserve a table or place a custom order at The Grand Oven, 17B Park Street, Kolkata. Est. 1887." />
+  <title>Reserve &amp; Order — The Grand Oven, Est. 1887</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     HEADER
+═══════════════════════════════════════ -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="The Grand Oven — Home">
+      <span class="logo-name">The Grand Oven</span>
+      <span class="logo-est">Est. 1887 · Park Street, Kolkata</span>
+    </a>
+    <nav class="main-nav" role="navigation" aria-label="Primary navigation">
+      <a href="index.html"   class="nav-link">Home</a>
+      <a href="about.html"   class="nav-link">About</a>
+      <a href="menu.html"    class="nav-link">Menu</a>
+      <a href="order.html"   class="nav-link active">Order</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="order.html" class="btn btn-primary nav-reserve">Reserve</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+  <ul class="mobile-nav-list" role="list">
+    <li><a href="index.html"   class="mobile-nav-link">Home</a></li>
+    <li><a href="about.html"   class="mobile-nav-link">About</a></li>
+    <li><a href="menu.html"    class="mobile-nav-link">Menu</a></li>
+    <li><a href="order.html"   class="mobile-nav-link">Order &amp; Reserve</a></li>
+    <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+<main id="main-content">
+
+<!-- ═══════════════════════════════════════
+     PAGE HERO
+═══════════════════════════════════════ -->
+<section class="page-hero" aria-label="Order and Reservations">
+  <div class="container">
+    <span class="page-hero-label">Reserve &amp; Order</span>
+    <h1 class="page-hero-title">Secure Your<br /><em style="font-style:italic;">Table or Order.</em></h1>
+    <p class="page-hero-subtitle">Reserve a table up to 14 days in advance, or place a custom order for your next celebration. Walk-ins are always warmly welcomed, subject to availability.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     ORDER SECTION
+═══════════════════════════════════════ -->
+<section class="section order-section" aria-label="Reservation and order forms">
+  <div class="container">
+    <div class="order-layout">
+
+      <!-- FORMS PANEL -->
+      <div>
+        <!-- Tabs -->
+        <div class="order-type-tabs" role="tablist" aria-label="Choose order type">
+          <button class="order-type-tab active" data-tab="reservation" role="tab" aria-selected="true" aria-controls="panel-reservation">Table Reservation</button>
+          <button class="order-type-tab" data-tab="custom" role="tab" aria-selected="false" aria-controls="panel-custom">Custom Order</button>
+          <button class="order-type-tab" data-tab="takeaway" role="tab" aria-selected="false" aria-controls="panel-takeaway">Takeaway Enquiry</button>
+        </div>
+
+        <!-- ─── PANEL 1: TABLE RESERVATION ─── -->
+        <div class="order-panel order-form-panel" data-panel="reservation" id="panel-reservation" role="tabpanel">
+          <h2 class="panel-title">Reserve a Table</h2>
+          <p class="panel-subtitle">Reservations are held for 15 minutes past the booking time. For groups of 7 or more, please contact us via WhatsApp for dedicated arrangements.</p>
+
+          <form data-feedback aria-label="Table reservation form">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="res-name">Full Name <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <input class="form-input" type="text" id="res-name" name="name" placeholder="Your full name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="res-phone">Phone Number <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <input class="form-input" type="tel" id="res-phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="res-email">Email Address <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+              <input class="form-input" type="email" id="res-email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="res-date">Preferred Date <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <input class="form-input" type="date" id="res-date" name="date" required />
+                <p class="form-hint">Up to 14 days in advance. We are closed on Mondays.</p>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="res-time">Preferred Time <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <select class="form-select" id="res-time" name="time" required>
+                  <option value="" disabled selected>Select a time</option>
+                  <optgroup label="Breakfast">
+                    <option>7:30 AM</option>
+                    <option>8:00 AM</option>
+                    <option>9:00 AM</option>
+                    <option>10:00 AM</option>
+                  </optgroup>
+                  <optgroup label="Lunch">
+                    <option>12:00 PM</option>
+                    <option>1:00 PM</option>
+                    <option>2:00 PM</option>
+                    <option>3:00 PM</option>
+                  </optgroup>
+                  <optgroup label="Afternoon Tea">
+                    <option>4:00 PM</option>
+                    <option>5:00 PM</option>
+                  </optgroup>
+                  <optgroup label="Evening">
+                    <option>6:00 PM</option>
+                    <option>7:00 PM</option>
+                    <option>7:30 PM</option>
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="res-guests">Number of Guests <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <select class="form-select" id="res-guests" name="guests" required>
+                  <option value="" disabled selected>Select</option>
+                  <option>1 guest</option>
+                  <option>2 guests</option>
+                  <option>3 guests</option>
+                  <option>4 guests</option>
+                  <option>5 guests</option>
+                  <option>6 guests</option>
+                  <option value="7+">7+ guests (WhatsApp us)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="res-section">Seating Preference</label>
+                <select class="form-select" id="res-section" name="section">
+                  <option value="" disabled selected>No preference</option>
+                  <option>Heritage Section (power points)</option>
+                  <option>Courtyard Side</option>
+                  <option>Arched Window Table</option>
+                  <option>Private Nook</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="res-occasion">Occasion</label>
+              <select class="form-select" id="res-occasion" name="occasion">
+                <option value="" disabled selected>Select if applicable</option>
+                <option>Birthday</option>
+                <option>Anniversary</option>
+                <option>Business Meeting</option>
+                <option>Adda / Casual Visit</option>
+                <option>Heritage High Tea</option>
+                <option>Work From Café</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="res-dietary">Dietary Requirements</label>
+              <select class="form-select" id="res-dietary" name="dietary">
+                <option value="none" selected>None / Not applicable</option>
+                <option>Vegetarian</option>
+                <option>Vegan</option>
+                <option>Jain</option>
+                <option>Gluten-aware</option>
+                <option>Nut allergy</option>
+                <option>Multiple requirements (please specify in notes)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="res-notes">Additional Notes</label>
+              <textarea class="form-textarea" id="res-notes" name="notes" placeholder="High chairs needed, accessibility requirements, special requests, or anything else we should know…" rows="3"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-check">
+                <input type="checkbox" name="newsletter" />
+                I would like to receive occasional updates on seasonal menus, Durga Puja specials, and new offerings from The Grand Oven.
+              </label>
+            </div>
+
+            <p class="form-hint" style="margin-bottom:1.25rem;">By submitting this form you agree to our <a href="terms.html" style="color:var(--terracotta);">Terms &amp; Conditions</a>. Cancellations made 24 hours or more before the booking are fully free. Last-minute cancellations may incur a ₹75 fee.</p>
+
+            <button type="submit" class="btn btn-primary btn-full" style="padding:1rem;">Confirm Reservation</button>
+          </form>
+        </div>
+
+        <!-- ─── PANEL 2: CUSTOM ORDER ─── -->
+        <div class="order-panel order-form-panel" data-panel="custom" id="panel-custom" role="tabpanel" style="display:none;">
+          <h2 class="panel-title">Custom Order</h2>
+          <p class="panel-subtitle">For celebration cakes, custom platters, and bespoke bakery orders. We require a minimum of 72 hours' notice. A 50% advance payment is required to confirm all custom orders.</p>
+
+          <form data-feedback aria-label="Custom order form">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="co-name">Full Name <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <input class="form-input" type="text" id="co-name" name="name" placeholder="Your full name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="co-phone">Phone Number <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <input class="form-input" type="tel" id="co-phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="co-email">Email Address <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+              <input class="form-input" type="email" id="co-email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="co-type">Order Type <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+              <select class="form-select" id="co-type" name="type" required>
+                <option value="" disabled selected>Select order type</option>
+                <option>Custom Celebration Cake (from ₹900)</option>
+                <option>Custom Bengali Mishti Platter</option>
+                <option>Custom Bread Assortment</option>
+                <option>Custom Pastry Box</option>
+                <option>Durga Puja Special Order</option>
+                <option>Corporate / Event Order</option>
+                <option>Other (describe in notes)</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="co-date">Required By (Date) <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <input class="form-input" type="date" id="co-date" name="required-date" required />
+                <p class="form-hint">Minimum 72 hours from today. We recommend 5+ days for complex orders.</p>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="co-time">Preferred Collection Time</label>
+                <select class="form-select" id="co-time" name="collection-time">
+                  <option value="" disabled selected>Select time</option>
+                  <option>7:30 – 10:00 AM (morning collection)</option>
+                  <option>12:00 – 2:00 PM (midday collection)</option>
+                  <option>4:00 – 6:00 PM (afternoon collection)</option>
+                  <option>Delivery (within 8km radius, ₹90 flat fee)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="co-serves">Serves / Quantity <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+              <select class="form-select" id="co-serves" name="serves" required>
+                <option value="" disabled selected>Approximate serving count</option>
+                <option>For 2</option>
+                <option>For 4–6</option>
+                <option>For 8–10</option>
+                <option>For 12–16</option>
+                <option>For 20+</option>
+                <option>Corporate / Event quantity (specify in notes)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="co-dietary">Dietary Requirements</label>
+              <select class="form-select" id="co-dietary" name="dietary">
+                <option value="none" selected>None / Standard</option>
+                <option>Eggless</option>
+                <option>Vegan</option>
+                <option>Jain (no root vegetables)</option>
+                <option>Nut-free</option>
+                <option>Gluten-aware</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="co-brief">Order Brief <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+              <textarea class="form-textarea" id="co-brief" name="brief" placeholder="Please describe your order in detail — flavour preferences, tier count, colours, dietary requirements, occasion theme, inscription text, or any specific inspirations…" rows="5" required></textarea>
+              <p class="form-hint">The more detail you provide, the better we can serve your brief. A team member will contact you within 4 working hours to discuss and confirm.</p>
+            </div>
+
+            <div style="background:var(--parchment);border:1px solid var(--border);border-radius:var(--r-md);padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
+              <p style="font-size:0.82rem;font-weight:500;color:var(--espresso);margin-bottom:0.4rem;">Payment Terms</p>
+              <p style="font-size:0.82rem;color:var(--warm-grey);font-weight:300;line-height:1.75;max-width:none;">A 50% advance payment via UPI or bank transfer is required to confirm your custom order. Full refund if cancelled 48 hours or more before the required date. No refund within 48 hours. Full details in our <a href="terms.html" style="color:var(--terracotta);">Terms &amp; Conditions</a>.</p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" style="padding:1rem;">Submit Custom Order Request</button>
+          </form>
+        </div>
+
+        <!-- ─── PANEL 3: TAKEAWAY ─── -->
+        <div class="order-panel order-form-panel" data-panel="takeaway" id="panel-takeaway" role="tabpanel" style="display:none;">
+          <h2 class="panel-title">Takeaway Enquiry</h2>
+          <p class="panel-subtitle">Planning to collect a selection of breads, pastries, or drinks for a meeting, gathering, or a quiet morning at home? Tell us what you need and we will have it ready.</p>
+
+          <form data-feedback aria-label="Takeaway enquiry form">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="ta-name">Full Name <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <input class="form-input" type="text" id="ta-name" name="name" placeholder="Your full name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="ta-phone">Phone Number <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <input class="form-input" type="tel" id="ta-phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="ta-date">Collection Date <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <input class="form-input" type="date" id="ta-date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="ta-time">Collection Time <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+                <select class="form-select" id="ta-time" name="time" required>
+                  <option value="" disabled selected>Select time</option>
+                  <option>7:30 – 9:00 AM</option>
+                  <option>9:00 – 11:00 AM</option>
+                  <option>11:00 AM – 1:00 PM</option>
+                  <option>1:00 – 4:00 PM</option>
+                  <option>4:00 – 7:00 PM</option>
+                  <option>Delivery (8km radius, ₹90 flat)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="ta-items">What Are You Looking For? <span aria-hidden="true" style="color:var(--terracotta);">*</span></label>
+              <textarea class="form-textarea" id="ta-items" name="items" placeholder="E.g. 2 loaves of Colonial White Sourdough, 6 Saffron Cardamom Lattes, 1 Heritage High Tea Set to go — or simply describe what you need…" rows="4" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="ta-delivery">Delivery Address (if applicable)</label>
+              <textarea class="form-textarea" id="ta-delivery" name="delivery-address" placeholder="Full address including landmark. Delivery available within 8km of 17B Park Street. Flat fee of ₹90." rows="2"></textarea>
+              <p class="form-hint">Delivery: 8km radius only. Estimated 2-hour window. ₹90 flat delivery charge.</p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" style="padding:1rem;">Send Takeaway Enquiry</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- SUMMARY SIDEBAR -->
+      <aside class="order-summary" aria-label="Visit information">
+        <p class="summary-brand">The Grand Oven</p>
+        <p class="summary-est">Est. 1887 · Park Street, Kolkata</p>
+
+        <div class="summary-highlight">
+          <p class="summary-highlight-label">Opening Hours</p>
+          <p class="summary-highlight-text">Tuesday – Sunday<br />7:30 AM – 9:00 PM<br /><span style="color:rgba(196,120,74,0.7);font-size:0.8rem;">Closed Mondays</span></p>
+        </div>
+
+        <div class="summary-sep"></div>
+
+        <div class="summary-row">
+          <span class="summary-key">Address</span>
+          <span class="summary-val">17B, Park Street<br />Kolkata – 700 016</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-key">Phone</span>
+          <span class="summary-val"><a href="tel:+919876543210" style="color:rgba(255,255,255,0.75);">+91-98765-43210</a></span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-key">WhatsApp</span>
+          <span class="summary-val"><a href="https://wa.me/9876543210" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.75);">wa.me/9876543210</a></span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-key">Email</span>
+          <span class="summary-val"><a href="mailto:hello@thegrandoven.in" style="color:rgba(255,255,255,0.75);">hello@thegrandoven.in</a></span>
+        </div>
+
+        <div class="summary-sep"></div>
+
+        <div class="summary-highlight">
+          <p class="summary-highlight-label">Max. Advance Booking</p>
+          <p class="summary-highlight-text">Table reservations up to 14 days in advance. Custom orders require minimum 72 hours notice.</p>
+        </div>
+
+        <div class="summary-sep"></div>
+
+        <p style="font-size:0.62rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:0.75rem;">Payment Accepted</p>
+        <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <span style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--r-pill);padding:0.25rem 0.65rem;font-size:0.68rem;color:rgba(255,255,255,0.55);">UPI</span>
+          <span style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--r-pill);padding:0.25rem 0.65rem;font-size:0.68rem;color:rgba(255,255,255,0.55);">Credit / Debit</span>
+          <span style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--r-pill);padding:0.25rem 0.65rem;font-size:0.68rem;color:rgba(255,255,255,0.55);">Cash</span>
+          <span style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--r-pill);padding:0.25rem 0.65rem;font-size:0.68rem;color:rgba(255,255,255,0.55);">Google Pay</span>
+          <span style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--r-pill);padding:0.25rem 0.65rem;font-size:0.68rem;color:rgba(255,255,255,0.55);">PhonePe</span>
+        </div>
+
+        <p class="summary-note">Walk-ins are always warmly welcomed, subject to table availability. For groups of 7 or more, please contact us directly via WhatsApp for special arrangements.</p>
+
+        <div style="margin-top:1.5rem;">
+          <a href="menu.html" class="btn btn-outline" style="width:100%;border-color:rgba(255,255,255,0.2);color:rgba(255,255,255,0.65);font-size:0.68rem;" onmouseover="this.style.borderColor='var(--terracotta)';this.style.color='var(--terracotta)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.2)';this.style.color='rgba(255,255,255,0.65)'">Browse the Menu</a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FEATURED COMBOS
+═══════════════════════════════════════ -->
+<section style="background:var(--cream);border-top:1px solid var(--border);padding-block:clamp(3rem,6vw,5rem);" aria-labelledby="order-combos-heading">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:2.5rem;">
+      <span class="section-label">Most Requested</span>
+      <h2 id="order-combos-heading" class="section-title" style="font-size:clamp(1.75rem,4vw,2.75rem);">Popular Combinations</h2>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem;">
+
+      <div class="product-card reveal" style="background:var(--ivory);">
+        <div class="product-card-top">
+          <h3 class="product-name" style="font-size:1.15rem;">The Study Combo</h3>
+          <span class="badge badge-sage">₹115</span>
+        </div>
+        <p class="product-desc">Any bread slice + Filter Kaapi or Masala Chai. Power points available. No time pressure — ever.</p>
+      </div>
+
+      <div class="product-card reveal reveal-delay-1" style="background:var(--ivory);">
+        <div class="product-card-top">
+          <h3 class="product-name" style="font-size:1.15rem;">Heritage High Tea Set</h3>
+          <span class="badge badge-gold">₹290</span>
+        </div>
+        <p class="product-desc">3 pastries + pot of Darjeeling or Chai for two. Served on the original Kapoor family crockery.</p>
+      </div>
+
+      <div class="product-card reveal reveal-delay-2" style="background:var(--ivory);">
+        <div class="product-card-top">
+          <h3 class="product-name" style="font-size:1.15rem;">Sunrise Breakfast Box</h3>
+          <span class="badge badge-terracotta">₹160</span>
+        </div>
+        <p class="product-desc">2 bread slices + seasonal preserve + egg preparation + espresso. Available 7:30 – 11:00 AM only.</p>
+      </div>
+
+      <div class="product-card reveal reveal-delay-3" style="background:var(--ivory);">
+        <div class="product-card-top">
+          <h3 class="product-name" style="font-size:1.15rem;">The Adda Table</h3>
+          <span class="badge badge-gold">₹760</span>
+        </div>
+        <p class="product-desc">For 4. 6 bread slices + 4 pastries + 4 drinks. No time limit implied. Named for the Bengali art of adda.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-logo-name">The Grand Oven</p>
+        <p class="footer-logo-sub">Est. 1887 · Kolkata</p>
+        <p class="footer-bio">An artisan café rooted in 138 years of Kolkata's culinary heritage. Five generations of the Kapoor family. One Park Street address. One sourdough starter, refreshed every morning since 1965.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/thegrandoven" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+          <a href="https://facebook.com/thegrandoven" class="footer-social-link" aria-label="Facebook" target="_blank" rel="noopener">FB</a>
+          <a href="https://wa.me/9876543210" class="footer-social-link" aria-label="WhatsApp" target="_blank" rel="noopener">WA</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Explore</p>
+        <ul class="footer-col-links">
+          <li><a href="index.html"   class="footer-col-link">Home</a></li>
+          <li><a href="about.html"   class="footer-col-link">Our Story</a></li>
+          <li><a href="menu.html"    class="footer-col-link">Menu</a></li>
+          <li><a href="order.html"   class="footer-col-link">Reserve a Table</a></li>
+          <li><a href="contact.html" class="footer-col-link">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-col-title">Specialities</p>
+        <ul class="footer-col-links">
+          <li><a href="menu.html" class="footer-col-link">Colonial White Sourdough</a></li>
+          <li><a href="menu.html" class="footer-col-link">Saffron Milk Bread</a></li>
+          <li><a href="menu.html" class="footer-col-link">Heritage High Tea</a></li>
+          <li><a href="menu.html" class="footer-col-link">Saffron Cardamom Latte</a></li>
+          <li><a href="menu.html" class="footer-col-link">Custom Celebration Cakes</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-col-title">Visit Us</p>
+        <address class="footer-address">
+          <strong>17B, Park Street</strong>
+          Kolkata – 700 016<br />West Bengal, India<br /><br />
+          <strong>Tue – Sun</strong>7:30 AM – 9:00 PM<br />Closed Mondays<br /><br />
+          <a href="tel:+919876543210" style="color:rgba(253,250,243,0.6);">+91-98765-43210</a><br />
+          <a href="mailto:hello@thegrandoven.in" style="color:rgba(253,250,243,0.6);">hello@thegrandoven.in</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2025 The Grand Oven. All rights reserved. Est. 1887, Park Street, Kolkata.</p>
+      <div class="footer-legal-links">
+        <a href="privacy.html" class="footer-legal-link">Privacy Policy</a>
+        <a href="terms.html"   class="footer-legal-link">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
